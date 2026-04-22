@@ -1,4 +1,4 @@
-package toko;
+
 
 public class pemasukan {
     private double totalPemasukan;

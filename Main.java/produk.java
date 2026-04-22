@@ -1,8 +1,8 @@
 public class produk {
     private String nama; 
     String Kategori;
-    protected double harga;
-    public int stok;
+    private  double harga;
+    private  int stok;
 
     public produk(String nama, double harga, int stok, String Kategori){
        this.nama = nama;
@@ -11,6 +11,13 @@ public class produk {
        this.Kategori = Kategori;
  
     } 
+
+    
+        
+    public String getNama() {
+        return nama;
+    }
+    
     public void tampilInfo(){
         System.out.println("Nama Produk: " + nama);
         System.out.println("Kategori: " + Kategori);
